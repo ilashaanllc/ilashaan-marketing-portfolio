@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Ilashaan Marketing portfolio</title>
-<meta name="claude:search" content="Portfolio of Ilashaan Marketing, a studio that builds custom websites. Shows four client sites, Rocoflex, Neighborhood Hero, Circular Clean-Tech Ecosystem and Star-Delta Electrix, with large screenshots, short notes and links. Minimal beige and brown design. Also: agency portfolio, web design case studies.">
+<meta name="claude:search" content="Portfolio of Ilashaan Marketing, a studio that builds custom websites. Shows four client sites, Rocoflex, Neighborhood Hero, Circular Clean-Tech Ecosystem and Star-Delta Electrix, with large screenshots, short notes, links and contact details. Minimal beige and brown design. Also: agency portfolio, web design case studies.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap">
 <style>
@@ -21,7 +21,7 @@ img{display:block;width:100%;height:auto}
 header .w{display:flex;justify-content:space-between;align-items:center;padding-block:12px}
 header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 header b{font-weight:500}
-nav{display:flex;gap:24px}
+nav{display:flex;gap:clamp(14px,2vw,24px)}
 .top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px 6vw;align-items:end;padding-block:clamp(36px,6vw,84px) clamp(36px,5vw,64px)}
 .top p{max-width:36ch;font-size:19px;line-height:1.5}
 .phones{background:var(--brown);overflow:hidden}
@@ -45,12 +45,14 @@ figcaption{margin-top:10px;font-size:15px;line-height:1.4;color:var(--mid)}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 5vw;margin-top:clamp(36px,5vw,72px)}
 .facts h3{font-weight:500;font-size:20px;line-height:1.3;margin-bottom:8px}
 .facts p{max-width:36ch;color:#d3c3ad}
+.facts ul{list-style:none;margin:8px 0 0;padding:0}
+.facts li a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;padding-bottom:36px;font-size:15px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:760px){.top,.say,.facts{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr)}.trio{gap:8px}.trio figcaption{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header id="top"><div class="w"><b>Ilashaan Marketing</b><nav><a href="#work">Work</a><a href="#about">About</a></nav></div></header>
+<header id="top"><div class="w"><b>Ilashaan Marketing</b><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <div class="w top"><h1>We don’t sell websites.<br>We sell growth.</h1><p>Completely custom websites, designed and built from scratch for each client. Here are four of them.</p></div>
 <div class="phones" id="work"><div class="w">
@@ -98,7 +100,10 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <section class="us" id="about"><div class="w"><h2>Premium websites at the lower end of market price.</h2>
 <div class="facts"><div><h3>Who we are</h3><p>A partnership of STEM students who put their time and expertise into building for our clients.</p></div>
 <div><h3>Ten years’ average experience</h3><p>Our dev team has worked through a wide range of customer requests.</p></div>
-<div><h3>Want one of your own?</h3><p>Reply to the message that brought you here and tell us about your business.</p></div></div></div></section>
+<div id="contact"><h3>Want one of your own?</h3><p>Tell us about your business.</p>
+<ul><li><a href="mailto:ilashaanmarketing@gmail.com">ilashaanmarketing@gmail.com</a></li>
+<li><a href="tel:+393512301771">+39 351 230 1771</a></li>
+<li><a href="https://wa.me/393512301771">Message us on WhatsApp</a></li></ul></div></div></div></section>
 </main>
 <footer><div class="w"><span>Ilashaan Marketing</span><a href="#top">Back to top</a></div></footer>
 </body></html>
